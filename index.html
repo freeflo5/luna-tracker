@@ -402,6 +402,8 @@ h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:12px;
 
 .empty-state{text-align:center;padding:40px 20px;color:var(--muted);font-size:13px;line-height:1.7}
 .empty-icon{font-size:36px;margin-bottom:12px;display:block}
+.prime-link{display:inline-flex;align-items:center;color:rgba(255,255,255,.55);text-decoration:none;font:400 13px 'DM Sans',system-ui,sans-serif;letter-spacing:.02em;padding:6px 8px 6px 4px;border-radius:14px;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.prime-link:active{color:#fff}
 </style>
 </head>
 <body class="no-select">
@@ -479,10 +481,12 @@ h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:12px;
   <div class="tab-page active" id="pageHome">
     <div style="width:100%;max-width:380px;margin:auto">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <div style="display:flex;align-items:center;gap:6px"><a class="prime-link" href="https://freeflo5.github.io/prime/" aria-label="Back to Prime">‹ Prime</a>
         <div class="couple-badge" id="coupleBadge" onclick="showCodeToast()" style="margin-bottom:0">
           <span class="dot"></span>
           <span id="badgeCode">—</span>
           <span id="goalBadge" style="margin-left:4px"></span>
+        </div>
         </div>
         <div id="moonPhaseDisplay" onclick="showMoonToast()" style="display:flex;flex-direction:column;align-items:center;cursor:pointer;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06)">
           <span id="moonPhaseEmoji" style="font-size:22px;line-height:1">🌙</span>
